@@ -6,7 +6,7 @@ const Screen = () => {
     const products = getAllProducts()
 
     return(
-        <SafeAreaView>
+        <SafeAreaView style={styles.container}>
             <FlatList 
                 style={styles.productsList}
                 data={products}
