@@ -1,5 +1,6 @@
-import { StatusBar, SafeAreaView, View, Text, Pressable, Image, StyleSheet, FlatList } from "react-native"
+import { StatusBar, SafeAreaView, StyleSheet, FlatList } from "react-native"
 import { getAllCategories } from "../../../services/category"
+import { CategoryItem } from "../../../components/category-item"
 
 const Screen = () => {
     const categories = getAllCategories()

@@ -7,6 +7,7 @@ const CategoriesLayout = () => {
                 name="list" 
                 options={{ title: 'Categorias' }}
             />
+            <Stack.Screen name="[id]" />
         </Stack>
     )
 }
